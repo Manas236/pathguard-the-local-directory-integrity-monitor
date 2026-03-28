@@ -1,0 +1,36 @@
+{
+  "version": 4,
+  "files": {
+    "cli.py": {
+      "status": "pending",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 1
+    },
+    "scanner.py": {
+      "status": "completed",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 1
+    },
+    "hasher.py": {
+      "status": "completed",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 1
+    },
+    "storage.py": {
+      "status": "skipped",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 2
+    },
+    "reporter.py": {
+      "status": "completed",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 1
+    }
+  },
+  "last_updated": "2026-03-28T19:26:57.262951"
+}
